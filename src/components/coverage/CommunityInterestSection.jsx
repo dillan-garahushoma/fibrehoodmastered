@@ -1,61 +1,47 @@
-import { useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowDown, ArrowUpRight, MapPin, MessagesSquare, Route, Send } from "lucide-react";
+import { ArrowRight, MessageCircle } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
 import { CoverageInterestForm } from "./CoverageInterestForm";
 import "./community.css";
 
 const SHARE_COPY = "Fibrehood is bringing fibre to our area. The more of us register, the sooner they build: fibrehood.co.zw/coverage";
 const JOURNEY = [
-  { Icon: MapPin, title: "Register your area", detail: "Tell us where you’d like to get connected." },
-  { Icon: MessagesSquare, title: "Invite your neighbours", detail: "Share the registration link with your community." },
-  { Icon: Route, title: "Help shape the next build", detail: "Local interest helps Fibrehood decide where to build next." },
+  { title: "Register your area", detail: "Tell us where you need fibre." },
+  { title: "Share with your community", detail: "Spread the word and get more neighbours involved." },
+  { title: "We build when there’s enough interest", detail: "Local interest helps Fibrehood decide where to build next." },
 ];
 
 export default function CommunityInterestSection({ initialAddress }) {
-  const [shareOpened, setShareOpened] = useState(false);
   const reduce = useReducedMotion();
+  const entrance = reduce ? {} : { initial: { opacity: 0, y: 12 }, whileInView: { opacity: 1, y: 0 }, viewport: { once: true, amount: 0.15 }, transition: { duration: 0.45 } };
   return (
-    <section className="community" aria-labelledby="community-title">
-      <header className="community-mast">
-        <picture>
-          <source media="(max-width: 640px)" srcSet="/images/coverage/community/neighbourhood-mobile.webp" />
-          <img className="community-photo" alt="" loading="lazy" width="1760" height="678"
-            src="/images/coverage/community/neighbourhood.webp" />
-        </picture>
-        <div className="container-lattice community-intro">
-          <p className="community-kicker">Connected communities</p>
-          <h2 id="community-title">Bring fibre to<br/><em>your street.</em></h2>
-          <p>Every neighbourhood starts with a voice. Tell us where yours needs fibre.</p>
-          <a href="#coverage-register" className="community-jump">Register your area <ArrowDown size={18} aria-hidden="true"/></a>
-        </div>
-      </header>
+    <section id="coverage-register" className="community" aria-labelledby="community-title">
       <div className="container-lattice community-body">
-        <div id="coverage-register" className="community-register">
+        <motion.header className="community-intro" {...entrance}>
+          <p className="community-kicker">Coverage</p>
+          <h2 id="community-title">Bring FibreHood to your <em>community.</em></h2>
+        </motion.header>
+        <motion.div className="community-register" {...entrance}>
           <CoverageInterestForm initialAddress={initialAddress} />
-        </div>
-        <aside className="community-story" aria-labelledby="community-journey">
-          <h3 id="community-journey">From one home<br/>to a neighbourhood.</h3>
-          <ol>{JOURNEY.map(({ Icon, title, detail }, i) => (
-            <li key={title}>
-              <motion.span className="community-stop" aria-hidden="true"
-                initial={false} whileInView={reduce ? undefined : { scale: [1, 1.13, 1] }}
-                viewport={{ once: true }} transition={{ delay: i * 0.15, duration: 0.4 }}>
-                <Icon size={18} />
-              </motion.span>
-              <div><strong>{title}</strong><p>{detail}</p></div>
-            </li>
-          ))}</ol>
+        </motion.div>
+        <motion.div className="community-story" {...entrance}>
+          <ol aria-label="How community registration works">
+            {JOURNEY.map(({ title, detail }, i) => (
+              <li key={title}>
+                <span className="community-stop" aria-hidden="true">{i + 1}</span>
+                <div><strong>{title}</strong><p>{detail}</p></div>
+              </li>
+            ))}
+          </ol>
           <div className="community-invite">
-            <p className="community-kicker"><Send size={15} aria-hidden="true"/> Community invitation</p>
+            <MessageCircle size={36} aria-hidden="true" />
             <blockquote>{SHARE_COPY}</blockquote>
-            <a href={`https://wa.me/?text=${encodeURIComponent(SHARE_COPY)}`} target="_blank" rel="noreferrer" onClick={() => setShareOpened(true)}>
-              Share on WhatsApp <ArrowUpRight size={18} aria-hidden="true"/>
-            </a>
-            {shareOpened && <p role="status">Your WhatsApp message is ready to share.</p>}
           </div>
-          <p className="community-partner">Manage a complex or estate? <Link to="/partners">Partner with us</Link></p>
-        </aside>
+          <a className="community-share" href={`https://wa.me/?text=${encodeURIComponent(SHARE_COPY)}`} target="_blank" rel="noopener noreferrer">
+            <MessageCircle size={20} aria-hidden="true" /> Forward to your WhatsApp group <ArrowRight size={20} aria-hidden="true" />
+          </a>
+          <p className="community-partner"><Link to="/partners">Manage a complex or estate? Partner with us <ArrowRight size={18} aria-hidden="true" /></Link></p>
+        </motion.div>
       </div>
     </section>
   );
