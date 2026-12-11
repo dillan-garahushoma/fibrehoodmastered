@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10213d">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <title>FibreHood — Standalone Pattern Experiments</title>
+    <link rel="stylesheet" href="standalone.css">
+    <script src="standalone.js" defer></script>
+  </head>
+  <body>
+    <header class="bar">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>FibreHood <span class="quiet">/ Pattern lab</span></a>
+      <p>ISOLATED RESEARCH · DEMO CONTENT ONLY</p>
+    </header>
+
+    <main id="top">
+      <section class="intro">
+        <p class="eyebrow">Creative engineering / local preview</p>
+        <h1>Patterns in a real browser.</h1>
+        <p class="lede">Five small, dependency-free adaptations of acquired component ideas. This page lets us inspect hierarchy, input and reduced-motion behavior while the original React sources remain untouched.</p>
+        <nav aria-label="Experiments" class="jump">
+          <a href="#markers">Marker field</a><a href="#dialog">Dialog</a><a href="#list">Sequential list</a><a href="#ripple">Ripple</a><a href="#blur">Progressive blur</a>
+        </nav>
+      </section>
+
+      <section class="row" id="markers">
+        <div class="copy">
+          <p class="num">01 / SVG MARKERS</p>
+          <h2>Position markers</h2>
+          <p>A geometric node field checks marker contrast and labeling. It is deliberately not a map and says nothing about FibreHood service coverage.</p>
+          <p class="meta">Pattern adaptation · no geographic data</p>
+        </div>
+        <div class="marker-stage" role="img" aria-label="Abstract grid with five sample network nodes; not geographic or coverage data">
+          <svg viewBox="0 0 660 280" aria-hidden="true">
+            <defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#aeb9c9"/></pattern></defs>
+            <rect width="660" height="280" fill="url(#dots)"/>
+            <g stroke="#9a7800" stroke-width="2" opacity=".72"><path d="M142 174 241 90 348 152 462 76 548 162" fill="none"/></g>
+            <g fill="#fff" stroke="#10213d" stroke-width="3"><circle cx="142" cy="174" r="9"/><circle cx="241" cy="90" r="9"/><circle cx="348" cy="152" r="9"/><circle cx="462" cy="76" r="9"/><circle cx="548" cy="162" r="9"/></g>
+            <g fill="#f4c400"><circle cx="142" cy="174" r="4"/><circle cx="241" cy="90" r="4"/><circle cx="348" cy="152" r="4"/><circle cx="462" cy="76" r="4"/><circle cx="548" cy="162" r="4"/></g>
+          </svg>
+          <span class="stage-note">SAMPLE NODES · NO COVERAGE CLAIM</span>
+        </div>
+      </section>
+
+      <section class="row" id="dialog">
+        <div class="copy">
+          <p class="num">02 / MEDIA OVERLAY</p>
+          <h2>Video dialog</h2>
+          <p>Native dialog provides a useful accessible baseline for media previews. The acquired source’s animation and iframe are not included in this adaptation.</p>
+          <p class="meta">Click to open · Escape to close</p>
+        </div>
+        <div class="dialog-stage">
+          <button class="poster" id="open-dialog" type="button" aria-haspopup="dialog" aria-controls="video-dialog">
+            <span class="play" aria-hidden="true">▶</span>
+            <span>Open local dialog specimen</span>
+          </button>
+          <dialog id="video-dialog" aria-labelledby="dialog-title">
+            <div class="dialog-top"><h3 id="dialog-title">Media preview specimen</h3><button type="button" id="close-dialog" class="close" aria-label="Close dialog">Close <span aria-hidden="true">×</span></button></div>
+            <div class="video-placeholder"><span class="play large" aria-hidden="true">▶</span><p>Local preview only<br><small>No video or third-party host loaded</small></p></div>
+          </dialog>
+        </div>
+      </section>
+
+      <section class="row" id="list">
+        <div class="copy">
+          <p class="num">03 / STAGGERED REVEAL</p>
+          <h2>Sequential list</h2>
+          <p>A short entrance sequence checks spacing and reading order. The source’s automatic updates would need reduced-motion and live-region review before use with changing information.</p>
+          <p class="meta">Animation disabled when reduced motion is requested</p>
+        </div>
+        <ol class="updates" id="updates" aria-label="Sample status updates">
+          <li><span class="dot green"></span><span>Plans compared</span><small>Sample status</small></li>
+          <li><span class="dot gold"></span><span>Coverage lookup</span><small>Sample status</small></li>
+          <li><span class="dot slate"></span><span>Signup help</span><small>Sample status</small></li>
+        </ol>
+      </section>
+
+      <section class="row" id="ripple">
+        <div class="copy">
+          <p class="num">04 / POINTER FEEDBACK</p>
+          <h2>Ripple action</h2>
+          <p>Pointer ripples are brief and decorative. The native action remains legible, focusable and usable with a keyboard.</p>
+          <p class="meta">Native button · keyboard focus visible</p>
+        </div>
+        <div class="action-stage">
+          <button class="action" id="ripple-button" type="button">Check plans <span aria-hidden="true">↗</span></button>
+          <output id="clicks" aria-live="polite">0 activations</output>
+        </div>
+      </section>
+
+      <section class="row last" id="blur">
+        <div class="copy">
+          <p class="num">05 / SCROLL EDGE</p>
+          <h2>Progressive blur</h2>
+          <p>A bottom-edge blur can soften a scroll boundary. The specimen keeps the heading and action outside the softened area, where they remain readable.</p>
+          <p class="meta">CSS backdrop-filter · scroll inside the panel</p>
+        </div>
+        <div class="blur-wrap">
+          <div class="blur-content">
+            <h3>Stay connected to what matters.</h3>
+            <p>Plans for a home full of devices, work that depends on a steady link, and the community beyond the router.</p>
+            <p>Availability depends on your address. Check your location to see current service options.</p>
+            <p>Keep the important details clear. A visual fade must not hide a plan name, price, result or action.</p>
+            <p>This additional copy lets the panel scroll and demonstrates how the boundary changes as content moves.</p>
+          </div>
+          <div class="blur-edge" aria-hidden="true"></div>
+        </div>
+      </section>
+      <footer class="foot"><span>Source components: <code>component-library/magicui/</code></span><span>Adaptations are not validation of the React source.</span></footer>
+    </main>
+  </body>
+</html>

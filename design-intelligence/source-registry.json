@@ -1,0 +1,1045 @@
+[
+  {
+    "name": "Godly / Recent Design Inspiration",
+    "url": "https://godly.website",
+    "observed_url": "https://recent.design/?ref=godly",
+    "type": "curated visual gallery",
+    "access": "Accessible; Godly URL redirected to Recent Design Inspiration",
+    "investigated": [
+      {
+        "title": "Plans Hero",
+        "detail_url": "https://recent.design/i/fquutvp-hours-plans-page-hero",
+        "source_url": "https://x.com/hours/status/2119170020412629369",
+        "creator": "Human Error / Hours",
+        "areas": ["pricing", "hero", "3D image composition"],
+        "directly_observed": ["gallery category filter", "filtered web feed", "post detail metadata", "embedded hero composition"],
+        "original_live_site": null,
+        "screenshot_archived": false,
+        "source_code_inspected": false,
+        "license": "Unverified; attribution/link only",
+        "reuse_decision": "Reference for principle only; do not copy screenshot, source, or code without permission",
+        "notes": "Dark field, centered headline and CTA, oversized glowing cyan logos around an app mark; caption describes refractive-glass 3D treatment."
+      }
+    ]
+  },
+  {
+    "name": "Awwwards",
+    "url": "https://www.awwwards.com/websites/",
+    "type": "awarded website gallery",
+    "access": "Accessible; gallery filters and project detail pages inspected",
+    "investigated": [
+      {
+        "title": "Where Opportunity Takes Root",
+        "detail_url": "https://www.awwwards.com/sites/where-opportunity-takes-root",
+        "original_url": "https://opportunity.waltonfamilyfoundation.org/",
+        "creator": "Gladeye",
+        "areas": ["community storytelling", "editorial composition", "scroll narrative", "chapter navigation"],
+        "directly_observed": ["Awwwards categories and project detail", "live site initial hero", "live page scroll states", "chapter navigation panel open and closed"],
+        "palette_reported_by_awwwards": ["#E7E72B"],
+        "screenshot_archived": false,
+        "source_code_inspected": false,
+        "license": "Unverified; no code or assets copied",
+        "reuse_decision": "Adapt story sequence and navigation principles only; do not reuse artwork or code"
+      },
+      {
+        "title": "Monet 100",
+        "detail_url": "https://www.awwwards.com/sites/monet-100",
+        "original_url": "https://100yearsmonet.com/",
+        "creator": "übernatural / Egor Galiy",
+        "areas": ["immersive hero", "interactive art exhibit", "timeline storytelling", "3D"],
+        "directly_observed": ["Awwwards project details and elements", "live entry composition", "sound toggle changed to off", "live page content and nav links"],
+        "screenshot_archived": false,
+        "source_code_inspected": false,
+        "license": "Unverified. Creator labels the site a non-commercial independent tribute; paintings are stated public domain. Site composition and code reuse are not licensed by that statement.",
+        "reuse_decision": "Composition principle only; no screenshot, image or code reused; sound-enabled experience not entered"
+      },
+      {
+        "title": "Continuance",
+        "detail_url": "https://www.awwwards.com/sites/continuance",
+        "original_url": "https://continuance.ai/",
+        "creator": "Hobro Digital / Chris Bennett",
+        "areas": ["immersive novel promotion", "single-object hero", "interactive narrative", "3D", "privacy explanation"],
+        "directly_observed": ["Awwwards project detail and listed technologies", "settled desktop pre-start state", "hero object and wordmark composition", "navigation routes", "camera/privacy disclaimer", "start action left untouched"],
+        "palette_reported_by_awwwards": ["#AD8AFF", "#343849"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "license": "Unverified; no code, copy or assets copied",
+        "reuse_decision": "Composition principle only. Keep FibreHood plans/coverage accessible without entering an experience and write privacy copy only for behavior the product actually implements."
+      },
+      {
+        "title": "Monument",
+        "detail_url": "https://www.awwwards.com/sites/monument",
+        "original_url": "https://monument.tv/",
+        "creator": "Monument",
+        "areas": ["film-studio storytelling", "editorial hero", "oversized type", "persistent navigation", "work portfolio"],
+        "directly_observed": ["Awwwards detail and live destination", "1440 x 1000 desktop hero", "animated hero footage changed during scroll", "persistent narrow logo/menu rail and edge labels", "menu opened into split coral-and-film composition with large section links", "long-form page headings and section order"],
+        "palette_reported_by_awwwards": [],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "license": "Unverified; no code, copy, video or assets copied",
+        "locally_rendered": false,
+        "reuse_decision": "Apply the principle of persistent but narrow wayfinding and strong editorial typography only. Use original FibreHood visuals and keep high-priority plans and coverage paths immediately legible."
+      },
+      {
+        "title": "Premotio",
+        "detail_url": "https://www.awwwards.com/sites/premotio",
+        "original_url": "https://premotio.com/",
+        "creator": "Premotio",
+        "areas": ["motion-design product", "preset categories", "editorial homepage", "interactive pricing", "long-form product storytelling"],
+        "directly_observed": ["Awwwards detail and feature storyboard", "live original homepage at 1440 x 1000", "oversized preset category list with active arrow", "floating angled card deck", "desktop page heading sequence through features, editor, pricing and contact", "cookie choice remained unresolved"],
+        "palette_reported_by_awwwards": [],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "license": "Unverified; no code, copy, screenshots or assets reused",
+        "locally_rendered": false,
+        "reuse_decision": "Study the large type navigation, wide negative space and product preview. Translate to a FibreHood service story only with responsive proof and content-specific interactions; do not imitate this motion tool’s aesthetic."
+      },
+      {
+        "title": "PDA Architecture",
+        "detail_url": "https://www.awwwards.com/sites/pda-architecture",
+        "original_url": "https://pda.archi/en",
+        "creator": "Partners & Dalous Architecture",
+        "areas": ["architecture portfolio", "full-bleed project imagery", "custom scroll storytelling", "full-screen navigation", "renovation and reuse narrative"],
+        "directly_observed": ["Awwwards detail and motion storyboard", "live English homepage at 1440 x 1000", "aerial Paris hero with persistent navigation", "custom Lenis scroll container", "project statement over full-bleed building image", "full-screen dark menu opened; close button had aria-expanded=true and accessible name"],
+        "palette_reported_by_awwwards": [],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "license": "Unverified; no code, copy, photography or assets reused",
+        "locally_rendered": false,
+        "reuse_decision": "Use full-bleed context imagery and the sparse information bands as principles. Keep service details readable over images, with strong contrast and ordinary scrolling; custom scroll must preserve keyboard and reduced-motion behavior."
+      },
+      {
+        "title": "Casa Momo",
+        "detail_url": "https://www.awwwards.com/sites/casa-momo",
+        "original_url": "https://www.casamomo.at/",
+        "creator": "Casa Momo",
+        "areas": ["hospitality art direction", "apartment catalogue", "property detail page", "booking CTA", "scroll typography"],
+        "directly_observed": ["Awwwards detail and listed animations", "1440 x 1000 original homepage hero", "Apartments listing page and nine unit links", "Boutique N°1 detail route", "hero and apartment-selection typography", "page heading sequence and booking links"],
+        "palette_reported_by_awwwards": [],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "license": "Unverified; no code, copy or photography reused",
+        "locally_rendered": false,
+        "reuse_decision": "Use the clear separation between identity-led hero, apartment index and unit-specific facts as a page-sequence principle. Preserve accurate plan facts and direct signup/availability actions on FibreHood pages."
+      },
+      {
+        "title": "Polpharma Biologics",
+        "detail_url": "https://www.awwwards.com/sites/polpharma-biologics",
+        "original_url": "https://www.polpharmabiologics.com/",
+        "creator": "Polpharma Biologics",
+        "areas": ["biopharma corporate story", "serif positioning headline", "biosimilar lifecycle", "global partnership narrative"],
+        "directly_observed": ["Awwwards detail storyboard", "live 1440 x 1000 hero and persistent navigation", "scroll to company statement and support line", "desktop heading sequence across lifecycle and pipeline", "fixed contact actions"],
+        "palette_reported_by_awwwards": [],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "license": "Unverified; no source, claims or assets reused",
+        "locally_rendered": false,
+        "reuse_decision": "Study the disciplined narrative and restrained palette. FibreHood technical claims must remain evidence-based and its plans and coverage accessible; do not borrow biotech metaphors or copy copywriting."
+      }
+    ]
+  },
+  {
+    "name": "Land-book",
+    "url": "https://land-book.com/",
+    "pricing_collection_url": "https://land-book.com/design/pricing-page",
+    "type": "curated website and pricing gallery",
+    "access": "Pricing collection and Mixpanel detail accessible; original Mixpanel page navigation timed out",
+    "investigated": [
+      {
+        "title": "Mixpanel Pricing: Find Your Plan & Get Started",
+        "detail_url": "https://land-book.com/websites/82279-mixpanel-pricing-find-your-plan-and-get-started-mixpanel",
+        "original_url": "https://mixpanel.com/pricing/",
+        "areas": ["pricing page", "trust proof", "tier presentation"],
+        "directly_observed": ["pricing gallery category", "detail metadata", "embedded opening screenshot"],
+        "screenshot_archived": false,
+        "source_code_inspected": false,
+        "license": "Unverified; no code or assets copied",
+        "reuse_decision": "Use sequence principle only; current live layout and plan behavior unverified"
+      }
+    ]
+  },
+  {
+    "name": "Lapa Ninja",
+    "url": "https://www.lapa.ninja/",
+    "pricing_search_url": "https://www.lapa.ninja/search/?q=pricing",
+    "type": "landing-page and section gallery",
+    "access": "Main navigation, search, full Pricing Sections collection, five detail pages, and five original destinations inspected",
+    "investigated": [
+      {
+        "title": "Kite",
+        "detail_url": "https://www.lapa.ninja/post/kite/",
+        "original_url": "https://kite.new/",
+        "pricing_url": "https://kite.new/pricing",
+        "areas": ["pricing tiers", "billing-period selection", "responsive plans"],
+        "directly_observed": ["Lapa pricing search result", "live pricing hero and tiers at desktop", "Yearly/Monthly selection", "Monthly selected and Pro price updated", "stacked mobile Free and Pro tiers"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "license": "No reuse license for site composition, screenshot, or code verified",
+        "reuse_decision": "Adapt pricing explanation and clear billing control; do not copy brand assets or code"
+      },
+      {
+        "title": "Strawberry Browser",
+        "detail_url": "https://www.lapa.ninja/post/strawberry-browser/",
+        "original_url": "https://strawberrybrowser.com/",
+        "areas": ["mobile hero", "conversion actions", "character illustration"],
+        "directly_observed": ["Lapa detail page at mobile width", "original mobile hero with two actions and product image", "cookie-dialog obstruction"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "license": "No reuse license verified",
+        "reuse_decision": "Do not count as a pricing composition; use only as a landing-page reference"
+      },
+      {
+        "title": "fal",
+        "detail_url": "https://www.lapa.ninja/post/fal-2/",
+        "original_url": "https://fal.ai/",
+        "pricing_url": "https://fal.ai/pricing",
+        "areas": ["pricing table", "commercial hero", "brand-specific illustration", "enterprise contact path"],
+        "directly_observed": ["Lapa detail page", "live pink pixel-art pricing hero at desktop", "customer-logo and trust strip", "GPU/VRAM/list price/low price table", "Start Building and Contact Sales actions"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "license": "No reuse license verified for website imagery, screenshots, or code",
+        "reuse_decision": "Adapt table information hierarchy for comparable business plans; use original FibreHood imagery"
+      },
+      {
+        "title": "Steel",
+        "detail_url": "https://www.lapa.ninja/post/steel/",
+        "original_url": "https://steel.dev/",
+        "pricing_url": "https://steel.dev/pricing",
+        "areas": ["hero composition", "differentiated pricing tiers", "usage-based offer", "enterprise contact path"],
+        "directly_observed": ["Lapa detail page at desktop", "live source hero with technical line-field art", "three pricing tiers at desktop", "Launch, Scale and Enterprise plan differentiation", "plan comparison and CTAs"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "license": "No reuse license verified for website imagery, screenshots, or code",
+        "reuse_decision": "Adapt tier contrast and usage explanation; do not copy identity, illustration or code"
+      },
+      {
+        "title": "Stripe",
+        "detail_url": "https://www.lapa.ninja/post/stripe-1/",
+        "original_url": "https://stripe.com/",
+        "pricing_urls": ["https://stripe.com/pricing", "https://stripe.com/pricing/custom"],
+        "areas": ["product-based standard pricing", "custom pricing", "business features", "enterprise path"],
+        "directly_observed": ["Lapa pricing section collection", "live standard pricing page with product rows and price columns", "Standard/Custom pricing navigation", "custom page with four benefits, customer logos and case study"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "license": "No reuse license verified for website composition, screenshots, logos, or code",
+        "reuse_decision": "Use the standard-versus-custom information split and aligned product-price rows as inspiration; do not copy Stripe assets or code"
+      }
+    ]
+  },
+  {
+    "name": "Magic UI",
+    "url": "https://magicui.design/docs/components",
+    "type": "React and Tailwind component library",
+    "access": "Catalog, official desktop component docs/demos, raw source files, and repository MIT notice inspected; 14 sources acquired",
+    "investigated": [
+      {
+        "title": "Border Beam",
+        "detail_url": "https://magicui.design/docs/components/border-beam",
+        "source_url": "https://github.com/magicuidesign/magicui/blob/main/apps/www/registry/magicui/border-beam.tsx",
+        "license_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+        "areas": ["animated border accent", "motion path", "React component API"],
+        "directly_observed": ["desktop demo preview", "Code tab usage example", "props and defaults table", "official source implementation", "MIT license text"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": true,
+        "source_acquired": true,
+        "license": "MIT; copyright and permission notice included with acquired source",
+        "locally_rendered": false,
+        "reuse_decision": "Stored as a licensed source candidate; requires Motion, a cn utility, Tailwind v4 utilities, and reduced-motion adaptation before practical use"
+      },
+      {
+        "title": "Marquee",
+        "detail_url": "https://magicui.design/docs/components/marquee",
+        "source_url": "https://github.com/magicuidesign/magicui/blob/main/apps/www/registry/magicui/marquee.tsx",
+        "license_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+        "areas": ["testimonials", "logo strip", "scrolling motion", "reduced-motion utility"],
+        "directly_observed": ["desktop demo with two testimonial rows", "props and defaults", "official source implementation", "MIT license text"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": true,
+        "source_acquired": true,
+        "license": "MIT; shared copyright and permission notice included alongside source",
+        "locally_rendered": false,
+        "reuse_decision": "Candidate only for approved repeatable testimonials or partner marks; requires verified keyframes and pause behavior"
+      },
+      {
+        "title": "Animated Beam",
+        "detail_url": "https://magicui.design/docs/components/animated-beam",
+        "source_url": "https://github.com/magicuidesign/magicui/blob/main/apps/www/registry/magicui/animated-beam.tsx",
+        "license_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+        "areas": ["animated SVG paths", "connected nodes", "integration diagram"],
+        "directly_observed": ["desktop demo with central and peripheral service nodes", "props and defaults", "official implementation source", "MIT license"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": true,
+        "source_acquired": true,
+        "license": "MIT; shared copyright and permission notice included alongside source",
+        "locally_rendered": false,
+        "reuse_decision": "Candidate for an accurately labeled node diagram only; continuous animation, geometry dependencies, and reduced-motion support need evaluation"
+      },
+      {
+        "title": "Shimmer Button",
+        "detail_url": "https://magicui.design/docs/components/shimmer-button",
+        "source_url": "https://github.com/magicuidesign/magicui/blob/main/apps/www/registry/magicui/shimmer-button.tsx",
+        "license_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+        "areas": ["primary action", "CSS gradient animation", "button states", "reduced-motion variant"],
+        "directly_observed": ["desktop demo", "props and 3-second default shimmer", "official implementation", "MIT license"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": true,
+        "source_acquired": true,
+        "license": "MIT; shared copyright and permission notice included alongside source",
+        "locally_rendered": false,
+        "reuse_decision": "Candidate only; perpetual shimmer may compete with CTA clarity, and keyframes/reduced-motion utility need verification"
+      },
+      {
+        "title": "Number Ticker",
+        "detail_url": "https://magicui.design/docs/components/number-ticker",
+        "source_url": "https://github.com/magicuidesign/magicui/blob/main/apps/www/registry/magicui/number-ticker.tsx",
+        "license_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+        "areas": ["animated metrics", "count-up/down", "scroll entry"],
+        "directly_observed": ["desktop count-up demo", "useInView trigger and spring source", "number formatting implementation"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": true,
+        "source_acquired": true,
+        "license": "MIT; complete shared copyright and permission notice stored in component-library/magicui/LICENSE.md",
+        "locally_rendered": false,
+        "reuse_decision": "Acquired verbatim for review. No reduced-motion handling; client metrics require approval; motion dependency and cn helper are not installed in the empty target repo."
+      },
+      {
+        "title": "Blur Fade",
+        "detail_url": "https://magicui.design/docs/components/blur-fade",
+        "source_url": "https://github.com/magicuidesign/magicui/blob/main/apps/www/registry/magicui/blur-fade.tsx",
+        "license_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+        "areas": ["scroll reveal", "opacity and blur", "staggered photo layout", "directional entrance"],
+        "directly_observed": ["desktop masonry example", "documentation examples and prop table", "official source implementation", "MIT license text"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": true,
+        "source_acquired": true,
+        "license": "MIT; shared copyright and permission notice included alongside source",
+        "locally_rendered": false,
+        "reuse_decision": "Acquired as a candidate; source has no reduced-motion branch. Add one before adoption; use only for a restrained visual entrance, not all content."
+      },
+      {
+        "title": "Text Animate",
+        "detail_url": "https://magicui.design/docs/components/text-animate",
+        "source_url": "https://github.com/magicuidesign/magicui/blob/main/apps/www/registry/magicui/text-animate.tsx",
+        "license_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+        "areas": ["animated headline", "character/word/line splitting", "staggered variants", "screen-reader label"],
+        "directly_observed": ["desktop demo examples", "restart controls", "official source implementation", "accessible prop documentation", "MIT license"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": true,
+        "source_acquired": true,
+        "license": "MIT; shared copyright and permission notice stored in component-library/magicui/LICENSE.md",
+        "locally_rendered": false,
+        "reuse_decision": "Acquired verbatim for review. Default accessibility mode supplies a full aria-label and screen-reader-only text, but source has no reduced-motion branch and Motion plus cn are not installed in the empty target repo."
+      },
+      {
+        "title": "Scroll Progress",
+        "detail_url": "https://magicui.design/docs/components/scroll-progress",
+        "source_url": "https://github.com/magicuidesign/magicui/blob/main/apps/www/registry/magicui/scroll-progress.tsx",
+        "license_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+        "areas": ["reading position", "scroll-linked indicator", "fixed top progress line"],
+        "directly_observed": ["desktop docs preview and usage", "official source implementation", "MIT license text"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": true,
+        "source_acquired": true,
+        "license": "MIT; shared copyright and permission notice included alongside source",
+        "locally_rendered": false,
+        "reuse_decision": "Acquired as a candidate for long story pages. Source lacks explicit reduced-motion or accessible treatment; mark decorative and keep other wayfinding visible."
+      },
+      {
+        "title": "Dotted Map",
+        "detail_url": "https://magicui.design/docs/components/dotted-map",
+        "source_url": "https://github.com/magicuidesign/magicui/blob/main/apps/www/registry/magicui/dotted-map.tsx",
+        "license_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+        "areas": ["SVG dot map", "custom location markers", "geographic illustration", "pulse effect"],
+        "directly_observed": ["desktop docs and usage", "mapSamples/marker props", "raw SVG generator source", "optional SVG pulse animation", "shared MIT license"],
+        "screenshot_archived": false,
+        "private_visual_captures": false,
+        "source_code_inspected": true,
+        "source_acquired": true,
+        "license": "MIT; shared notice in component-library/magicui/LICENSE.md",
+        "locally_rendered": false,
+        "reuse_decision": "Only use accurate approved service locations; generated map samples are not coverage evidence. No reduced-motion branch; dependency `svg-dotted-map` and cn alias are unverified."
+      },
+      {
+        "title": "Hero Video Dialog",
+        "detail_url": "https://magicui.design/docs/components/hero-video-dialog",
+        "source_url": "https://github.com/magicuidesign/magicui/blob/main/apps/www/registry/magicui/hero-video-dialog.tsx",
+        "license_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+        "areas": ["video modal", "media preview", "dialog transition", "keyboard Escape handling"],
+        "directly_observed": ["desktop docs/API", "source trigger label and thumbnail alt", "Escape handler", "iframe title", "icon-only close lacks accessible name", "shared MIT license"],
+        "screenshot_archived": false,
+        "private_visual_captures": false,
+        "source_code_inspected": true,
+        "source_acquired": true,
+        "license": "MIT; shared notice in component-library/magicui/LICENSE.md",
+        "locally_rendered": false,
+        "reuse_decision": "Candidate for an approved customer story video only after adding close labeling, focus management and reduced-motion behavior; vet remote media/privacy. Motion, lucide-react and cn are dependencies."
+      },
+      {
+        "title": "Animated List",
+        "detail_url": "https://magicui.design/docs/components/animated-list",
+        "source_url": "https://github.com/magicuidesign/magicui/blob/main/apps/www/registry/magicui/animated-list.tsx",
+        "license_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+        "areas": ["sequential reveal", "stacked list", "spring motion"],
+        "directly_observed": ["desktop demo with repeated event cards", "delay prop", "source appends items then stops", "Motion spring implementation", "no reduced-motion or live-region handling", "shared MIT license"],
+        "screenshot_archived": false,
+        "private_visual_captures": false,
+        "source_code_inspected": true,
+        "source_acquired": true,
+        "license": "MIT; shared notice in component-library/magicui/LICENSE.md",
+        "locally_rendered": false,
+        "reuse_decision": "Only for optional explanatory content; not for delayed plan facts or coverage results. Motion and cn alias are unverified."
+      },
+      {
+        "title": "Ripple Button",
+        "detail_url": "https://magicui.design/docs/components/ripple-button",
+        "source_url": "https://github.com/magicuidesign/magicui/blob/main/apps/www/registry/magicui/ripple-button.tsx",
+        "license_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+        "areas": ["native CTA", "pointer ripple", "click feedback"],
+        "directly_observed": ["desktop demo/API", "native button implementation", "timed pointer-origin ripple", "custom animate-rippling utility", "no reduced-motion branch or default button type", "shared MIT license"],
+        "screenshot_archived": false,
+        "private_visual_captures": false,
+        "source_code_inspected": true,
+        "source_acquired": true,
+        "license": "MIT; shared notice in component-library/magicui/LICENSE.md",
+        "locally_rendered": false,
+        "reuse_decision": "Optional pointer feedback only. Add type=button where needed, retain visible focus, and provide reduced-motion treatment."
+      },
+      {
+        "title": "Animated Circular Progress Bar",
+        "detail_url": "https://magicui.design/docs/components/animated-circular-progress-bar",
+        "source_url": "https://github.com/magicuidesign/magicui/blob/main/apps/www/registry/magicui/animated-circular-progress-bar.tsx",
+        "license_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+        "areas": ["percentage gauge", "SVG progress visualization", "CSS value transition"],
+        "directly_observed": ["desktop docs/API", "min/max/value mapping", "SVG gauge and centered numeric label", "no progressbar role/value semantics", "no reduced-motion branch", "shared MIT license"],
+        "screenshot_archived": false,
+        "private_visual_captures": false,
+        "source_code_inspected": true,
+        "source_acquired": true,
+        "license": "MIT; shared notice in component-library/magicui/LICENSE.md",
+        "locally_rendered": false,
+        "reuse_decision": "Do not present as network availability, speed or deployment status without an accurate data source and accessible progress semantics."
+      },
+      {
+        "title": "Progressive Blur",
+        "detail_url": "https://magicui.design/docs/components/progressive-blur",
+        "source_url": "https://github.com/magicuidesign/magicui/blob/main/apps/www/registry/magicui/progressive-blur.tsx",
+        "license_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+        "areas": ["scroll edge fade", "layered backdrop filter", "mask gradients"],
+        "directly_observed": ["desktop usage example and props", "raw CSS mask/backdrop-filter layers", "no motion library", "shared MIT license"],
+        "screenshot_archived": false,
+        "private_visual_captures": false,
+        "source_code_inspected": true,
+        "source_acquired": true,
+        "license": "MIT; shared notice in component-library/magicui/LICENSE.md",
+        "locally_rendered": false,
+        "reuse_decision": "Decorative only; verify browser support and preserve contrast/readability outside the blur region. cn alias is unverified."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / Prism UI",
+    "url": "https://21st.dev/community/components",
+    "type": "React and Tailwind community component library",
+    "access": "Community index and pricing detail/preview inspected at desktop. Linked Prism UI source returned HTTP 403 Cloudflare verification; source not copied.",
+    "investigated": [
+      {
+        "title": "Pricing",
+        "detail_url": "https://21st.dev/@Codehagen/components/pricing",
+        "preview_url": "https://cdn.21st.dev/bundled/1474.html",
+        "source_url": "https://www.prismui.tech/docs/sections/pricing",
+        "areas": ["three-tier pricing", "monthly/yearly control", "popular-plan emphasis", "price transition"],
+        "directly_observed": ["desktop component detail", "standalone rendered preview", "monthly to annual price state change", "listed dependencies", "MIT label on marketplace detail", "original source blocked by Cloudflare"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "Marketplace labels MIT; original source and complete license notice not independently accessible; reuse not cleared",
+        "locally_rendered": false,
+        "reuse_decision": "Pattern reference only until the linked source and attribution requirements can be reviewed. Do not copy code; verify 21st.dev backlink terms before any future reuse."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / Diar Muradi and WRAPCODERS",
+    "url": "https://21st.dev/community/components/s/pricing",
+    "type": "React and Tailwind community component library",
+    "access": "Two distinct desktop examples inspected with interactions. One source JSON was directly inspected but lacks a displayed license; the other is listed MIT but complete source is available only with an account.",
+    "investigated": [
+      {
+        "title": "Seat-Based Pricing Slider",
+        "detail_url": "https://21st.dev/@diarmuradi/components/pricing-5",
+        "source_url": "https://diarmuradi.com/r/pricing-5.json",
+        "preview_url": "https://cdn.21st.dev/diarmuradi/pricing-5/default/bundle.1789972871225-e7016df9-d577-4263-9e6d-dde494b503da.html",
+        "areas": ["quantity-based price", "seat slider", "tier threshold", "animated price"],
+        "directly_observed": ["desktop embedded preview", "keyboard slider update", "total and per-seat price behavior", "published source JSON", "reduced-motion handling in source", "dependencies"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": true,
+        "source_acquired": false,
+        "license": "No license displayed on the detail page or in the linked registry item; reuse permission not established",
+        "locally_rendered": false,
+        "reuse_decision": "Pattern reference only. Do not copy the publicly exposed source absent a clear license."
+      },
+      {
+        "title": "Split Hero Pricing",
+        "detail_url": "https://21st.dev/@wrapcoders/components/split-hero-pricing",
+        "preview_url": "https://cdn.21st.dev/wrapcoders/split-hero-pricing/default/bundle.1795705955500-fa1a2828-7519-4459-af53-73483f88d3e3.html",
+        "areas": ["split hero", "single-plan presentation", "social proof", "monthly/yearly control", "enterprise contact path"],
+        "directly_observed": ["desktop embedded preview", "monthly to yearly price toggle", "usage demo code", "MIT label", "source account gate"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "Marketplace labels MIT; complete implementation and license notice were not independently reviewed",
+        "locally_rendered": false,
+        "reuse_decision": "Pattern reference only until source and full license/attribution details are reviewed. Demo customer proof is not reusable factual content."
+      },
+      {
+        "title": "Toggleable Add-on Pricing",
+        "detail_url": "https://21st.dev/@diarmuradi/components/pricing-9",
+        "source_url": "https://diarmuradi.com/r/pricing-9.json",
+        "preview_url": "https://cdn.21st.dev/diarmuradi/pricing-9/default/bundle.1789252452451-a6777e36-0264-4c2b-9f1e-fff99d004e92.html",
+        "areas": ["optional modules", "add-on switches", "live total", "base and variable price"],
+        "directly_observed": ["desktop embedded preview", "add-on switch interaction", "selected module count and total update", "source link and dependencies"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "No license displayed on the detail page; reuse permission not established",
+        "locally_rendered": false,
+        "reuse_decision": "Pattern reference only unless add-on pricing is a real approved FibreHood offer and reuse permission is established."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / WRAPCODERS",
+    "url": "https://21st.dev/community/components/s/hero",
+    "type": "React and Tailwind community hero component library",
+    "access": "Insurance Agency Hero desktop marketplace preview and standalone demo inspected. Category switching and bundle-summary interaction were triggered. Source implementation is account-gated.",
+    "investigated": [
+      {
+        "title": "Insurance Agency Hero",
+        "detail_url": "https://21st.dev/@wrapcoders/components/insurance-agency-hero",
+        "preview_url": "https://cdn.21st.dev/wrapcoders/insurance-agency-hero/default/bundle.1795706438461-8c6177a3-fd87-4667-a5c1-cf928ee66ccf.html",
+        "areas": ["full-bleed hero photo", "category selector", "dynamic quote card", "multi-offer bundle summary", "social proof"],
+        "directly_observed": ["desktop standalone hero", "Home to Auto category state change", "bundle transition and calculated monthly summary", "MIT label", "demo usage code and account-gated implementation"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "Marketplace labels MIT; complete implementation and license notice were not independently reviewed",
+        "locally_rendered": false,
+        "reuse_decision": "Visual/interaction reference only until implementation, complete license notice and attribution terms are reviewed. All displayed trust/price/coverage claims and images are demo content."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / iBrandify",
+    "url": "https://21st.dev/community/components/s/testimonials",
+    "type": "React and Tailwind testimonial component library",
+    "access": "Testimonial category explored; Quote Crossfade detail and standalone desktop preview inspected. Selected quote via named tab. Full source is account-gated.",
+    "investigated": [
+      {
+        "title": "Quote Crossfade",
+        "detail_url": "https://21st.dev/@ibrandify/components/quote-crossfade",
+        "preview_url": "https://cdn.21st.dev/ibrandify/quote-crossfade/default/bundle.1791502306247-edf913bf-9331-47fc-af00-94c64e9fd518.html",
+        "areas": ["single testimonial", "manual quote selection", "previous/next controls", "transition claim", "attribution"],
+        "directly_observed": ["desktop standalone composition", "second testimonial selection", "accessible group and button labels", "explicit fictional-content notice", "MIT marketplace label"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "Marketplace labels MIT; full implementation and license notice not independently reviewed",
+        "locally_rendered": false,
+        "reuse_decision": "Pattern reference only until source and full license/attribution requirements are reviewed; do not reuse fictional testimonials. Reduced-motion behavior remains unverified."
+      }
+    ]
+  },
+  {
+    "name": "MicroKit / Henrique Barone",
+    "url": "https://microkit.co/components/magnetic-fill-button",
+    "type": "React and Tailwind microinteraction library",
+    "access": "Desktop preview and code tab inspected; hover effect triggered. Official GitHub repository and full MIT license inspected.",
+    "investigated": [
+      {
+        "title": "Magnetic Fill Button",
+        "detail_url": "https://21st.dev/@henriquegpb/components/microkit-magnetic-fill-button",
+        "source_url": "https://microkit.co/components/magnetic-fill-button",
+        "repository_url": "https://github.com/henriquegpb/microkit",
+        "license_url": "https://github.com/henriquegpb/microkit/blob/main/LICENSE",
+        "areas": ["magnetic pointer response", "button hover fill", "focus-visible state"],
+        "directly_observed": ["desktop hover preview", "complete 28-line TypeScript source", "MIT license and copyright notice"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": true,
+        "source_acquired": true,
+        "license": "MIT; full Henrique Barone copyright and permission notice preserved locally",
+        "locally_rendered": false,
+        "reuse_decision": "Acquired at component-library/21st-dev/magnetic-fill-button.tsx. Requires an explicit type when used in a form, keyboard/focus review, and Tailwind/browser compatibility checks."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / Corsair UI",
+    "url": "https://21st.dev/community/components/s/form",
+    "type": "React and Tailwind form component library",
+    "access": "Form category explored, Contact Form details and standalone desktop preview inspected, linked source and license identified. No submission performed.",
+    "investigated": [
+      {
+        "title": "Contact Form",
+        "detail_url": "https://21st.dev/@kevingirelli/components/contact-form",
+        "preview_url": "https://cdn.21st.dev/kevingirelli/contact-form/default/bundle.1791041663088-a865c431-ef9e-4289-9a4c-a145ff0ba6e4.html",
+        "source_url": "https://github.com/KevinGirelli/corsair-ui/blob/main/registry/default/components/blocks/contact-form.tsx",
+        "license_url": "https://github.com/KevinGirelli/corsair-ui/blob/main/LICENSE",
+        "areas": ["contact form", "two-column information and form layout", "pending/success/error states", "email fallback"],
+        "directly_observed": ["desktop standalone form", "source imports and callback status design", "required field source", "MIT label and source link"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": true,
+        "source_acquired": false,
+        "license": "Linked Corsair UI repository license is MIT",
+        "locally_rendered": false,
+        "reuse_decision": "Not acquired because it depends on six unverified Corsair UI primitives plus lucide-react, and the target stack is not configured. Revisit if those primitives are adopted."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / Tailark sign-up",
+    "url": "https://21st.dev/@meschacirung/components/sign-up",
+    "type": "React and Tailwind community component library",
+    "access": "Detail and standalone desktop preview inspected. Preview provenance differs from listing attribution; no source or license confirmed.",
+    "investigated": [
+      {
+        "title": "Tailark Sign-up Card",
+        "detail_url": "https://21st.dev/@meschacirung/components/sign-up",
+        "preview_url": "https://cdn.21st.dev/larsen66/sign-up/default/bundle.1751848930922.html",
+        "areas": ["account creation", "social sign-in options", "identity fields", "sign-in link"],
+        "directly_observed": ["desktop standalone preview", "form hierarchy", "Google and Microsoft buttons", "shadcn controls and Next Link imports", "detail author/category and preview publisher mismatch"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "No license or complete notice verified",
+        "locally_rendered": false,
+        "reuse_decision": "Pattern reference only. Do not copy code or imply social identity providers without confirming provenance, license, and actual product support."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / Alok split-panel FAQ",
+    "url": "https://21st.dev/community/components/s/features",
+    "type": "React and Tailwind community feature components",
+    "access": "Detail and standalone desktop preview inspected; marketplace labels MIT but complete source is account-gated.",
+    "investigated": [
+      {
+        "title": "Split Panel Image-Synced FAQ/Features",
+        "detail_url": "https://21st.dev/@aloksivastava1025/components/cue-split-panel-image-synced-faq-features",
+        "preview_url": "https://cdn.21st.dev/larsen66/cue-split-panel-image-synced-faq-features/default/bundle.1794431197440-4358ba27-494f-41d6-8c62-c8679a162c87.html",
+        "areas": ["feature questions", "accordion interaction", "paired media", "image crossfade"],
+        "directly_observed": ["1440 px desktop layout", "active question and answer state", "blurred image panel", "remote Pinterest media with empty alt text", "buttons without aria-expanded", "author/publisher path mismatch"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "Marketplace lists MIT; complete source and notice not independently reviewed",
+        "locally_rendered": false,
+        "reuse_decision": "Composition reference only. Do not reuse demo copy or images; confirm provenance and provide accessible controls before adapting the pattern."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / ScrollXUI Features With Panel",
+    "url": "https://21st.dev/community/components/s/features",
+    "type": "React and Tailwind community feature components",
+    "access": "Detail and standalone desktop preview inspected. Linked source endpoint currently returns HTTP 402 (deployment paused).",
+    "investigated": [
+      {
+        "title": "Features With Panel",
+        "detail_url": "https://21st.dev/@scrollxui/components/features-with-panel",
+        "preview_url": "https://cdn.21st.dev/scrollxui/features-with-panel/default/bundle.1790117760562-dfbab654-0cfb-47c3-ae53-b6865495c2f7.html",
+        "source_url": "https://scrollxui.dev/registry/features/features-with-panel.json",
+        "areas": ["feature list", "paired media panel", "row selection", "sticky panel"],
+        "directly_observed": ["1440 px desktop layout", "five selectable list rows", "selected row outline change", "video panel", "two video elements with same source", "clickable list items without button semantics or exposed selected state", "linked source endpoint HTTP 402"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "Marketplace labels MIT; linked source unavailable during review",
+        "locally_rendered": false,
+        "reuse_decision": "Pattern reference only until source is available and keyboard and assistive-technology behavior is confirmed."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / Dot Matrix Feature Accordion",
+    "url": "https://21st.dev/community/components/s/features",
+    "type": "React and Tailwind community feature components",
+    "access": "Detail and desktop preview inspected; marketplace lists MIT but complete source is account-gated.",
+    "investigated": [
+      {
+        "title": "Dot Matrix Feature Accordion",
+        "detail_url": "https://21st.dev/@kedhareswer/components/dot-matrix-feature-accordion",
+        "preview_url": "https://cdn.21st.dev/kedhareswer/dot-matrix-feature-accordion/default/bundle.1795177278118-4d321ff7-bd77-4f47-987a-34f23569c2d7.html",
+        "areas": ["feature accordion", "auto-advance", "interactive card", "dot-matrix animation"],
+        "directly_observed": ["1440 px desktop layout", "six named feature buttons", "aria-expanded selected state", "show-next-feature button", "changing account card", "marketplace description of 1.85 second autoplay"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "Marketplace lists MIT; full implementation not independently reviewed",
+        "locally_rendered": false,
+        "reuse_decision": "Pattern reference only. Do not reuse sample financial claims, balances, initials or user data. Consider disabling autoplay or adding pause controls if adapting."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / brijr Feature Modern",
+    "url": "https://21st.dev/community/components/s/features",
+    "type": "React and Tailwind community feature components",
+    "access": "Detail and standalone desktop preview inspected; source gated and no license label visible in detail.",
+    "investigated": [
+      {
+        "title": "Feature Modern",
+        "detail_url": "https://21st.dev/@brijr/components/feature-modern",
+        "preview_url": "https://cdn.21st.dev/larsen66/feature-modern/default/bundle.1757993312673.html",
+        "areas": ["feature section", "three-column benefits", "icon-led copy"],
+        "directly_observed": ["1440 px desktop composition", "three icon/text columns", "heading and subheading hierarchy", "Lorem Ipsum placeholder content", "listed dependencies", "no visible license label", "author/preview publisher path mismatch"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "No license label or complete notice verified",
+        "locally_rendered": false,
+        "reuse_decision": "Hierarchy reference only. Do not copy source or placeholder content; resolve source provenance and license before reuse."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / PrebuiltUI Feature Sections",
+    "url": "https://21st.dev/community/components/s/features",
+    "type": "React and Tailwind community feature components",
+    "access": "Listing and standalone desktop preview inspected. No complete license notice visible; preview publisher path differs from listing attribution.",
+    "investigated": [
+      {
+        "title": "Feature Sections",
+        "detail_url": "https://21st.dev/@prebuiltui/components/feature-sections/features-section-dark-theme",
+        "preview_url": "https://cdn.21st.dev/larsen66/feature-sections/features-section-dark-theme/bundle.1757568317457.html",
+        "areas": ["benefits section", "three-column grid", "icon-led feature copy"],
+        "directly_observed": ["1440 px desktop layout", "small section label", "heading and introduction", "three icon/text columns", "no interactive controls", "no visible license label", "listing and preview publisher differ"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "No license label or complete notice verified",
+        "locally_rendered": false,
+        "reuse_decision": "High-level layout reference only; do not use preview copy or source absent a verified license and provenance."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / Systra Lamp Switch Feature",
+    "url": "https://21st.dev/community/components/s/features",
+    "type": "React and Tailwind community feature components",
+    "access": "Listing and standalone desktop preview inspected. Marketplace lists MIT; full component source is account-gated.",
+    "investigated": [
+      {
+        "title": "Lamp Switch Feature",
+        "detail_url": "https://21st.dev/@systra-tools/components/lamp-switch-feature",
+        "preview_url": "https://cdn.21st.dev/systra-tools/lamp-switch-feature/default/bundle.1796239808118-5fdcc083-4271-4558-bfe3-7e7fa2b71aa0.html",
+        "areas": ["lighting product hero", "full-bleed product image", "editorial headline", "product CTA"],
+        "directly_observed": ["1440 px desktop static hero", "product title and price", "Order the lamp link", "no lamp switch or lighting control in preview DOM", "MIT listing", "Framer Motion and lucide-react dependencies"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "Marketplace lists MIT; full notice and implementation not independently reviewed",
+        "locally_rendered": false,
+        "reuse_decision": "Product hero reference only. The title promises a switch interaction absent from the preview; do not cite this as an observed interactive pattern."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / Ravi Katiyar Animated Feature Card",
+    "url": "https://21st.dev/community/components/s/features",
+    "type": "React and Tailwind community feature components",
+    "access": "Detail and standalone desktop preview inspected. Framer Motion dependency identified; source gated and no license label visible.",
+    "investigated": [
+      {
+        "title": "Animated Feature Card",
+        "detail_url": "https://21st.dev/@ravikatiyar162/components/feature-card-1",
+        "preview_url": "https://cdn.21st.dev/ravikatiyar162/feature-card-1/default/bundle.1759299143271.html",
+        "areas": ["benefit cards", "hover lift", "illustrated features", "three-column grid"],
+        "directly_observed": ["1440 px desktop layout", "three benefit cards", "10 px lift on hover", "image alt labels", "externally hosted illustration", "Framer Motion dependency", "no license label visible"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "No license label or complete notice verified",
+        "locally_rendered": false,
+        "reuse_decision": "Layout/motion reference only; do not reuse health claims or remote images. Verify license and reduced-motion behavior before considering source."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / Ruixen Feature Accordion",
+    "url": "https://21st.dev/community/components/s/features",
+    "type": "React and Tailwind community feature components",
+    "access": "Listing detail and standalone desktop preview inspected. No license label visible; implementation not acquired.",
+    "investigated": [
+      {
+        "title": "Feature Accordion Section",
+        "detail_url": "https://21st.dev/@ruixen.ui/components/feature-accordion-section",
+        "preview_url": "https://cdn.21st.dev/ruixen.ui/feature-accordion-section/default/bundle.1755338980061.html?theme=light",
+        "areas": ["feature accordion", "image and text pairing", "item counts", "expandable content"],
+        "directly_observed": ["1440 px desktop layout", "six feature rows", "expanded image and description state", "aria-expanded updated on activated button", "analytics row paired with generic email interface image", "no license visible"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "No license label or complete notice verified",
+        "locally_rendered": false,
+        "reuse_decision": "Interaction reference only. Treat demo imagery, labels and counts as placeholders; verify license before code reuse."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / Le Thanh Sticky Scroll Cards",
+    "url": "https://21st.dev/community/components/s/features",
+    "type": "React and Tailwind community components",
+    "access": "Detail and scrolled desktop preview inspected; source account-gated and no license label visible.",
+    "investigated": [
+      {
+        "title": "Sticky scroll cards section",
+        "detail_url": "https://21st.dev/@minhxthanh/components/sticky-scroll-cards-section",
+        "preview_url": "https://cdn.21st.dev/minhxthanh/sticky-scroll-cards-section/default/bundle.1755080220031.html",
+        "areas": ["sticky scrolling", "overlapping cards", "alternating text and imagery", "feature narrative"],
+        "directly_observed": ["1440 px desktop layout", "four pastel panels", "image and text split", "computed sticky positioning at top 200 px", "scroll overlap", "external illustrative images", "no license visible"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "No license label or complete notice verified",
+        "locally_rendered": false,
+        "reuse_decision": "Composition reference only. Consider reduced-motion and non-sticky fallback; do not reuse sample claims or imagery."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / Caliper UI Bento Features",
+    "url": "https://21st.dev/community/components/s/features",
+    "type": "React and Tailwind community feature components",
+    "access": "Listing and desktop preview inspected; marketplace labels MIT but full source is account-gated.",
+    "investigated": [
+      {
+        "title": "Bento Features",
+        "detail_url": "https://21st.dev/@sarmaasis/components/bento-features",
+        "preview_url": "https://cdn.21st.dev/sarmaasis/bento-features/default/bundle.1795618875564-b8b3909f-3a1a-4508-b75c-116af813905a.html",
+        "areas": ["bento feature grid", "preference switches", "metric", "terminal demo", "avatar stack"],
+        "directly_observed": ["1440 px desktop layout", "five varied tiles", "weekly digest switch toggled", "aria-checked state changed", "listing MIT label", "source gate"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "Marketplace labels MIT; complete implementation and notice not independently reviewed",
+        "locally_rendered": false,
+        "reuse_decision": "Composition and control reference only. Verify storage before making persistence claims; replace all demo proof and text with approved content."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / Le Thanh Interactive Image Accordion",
+    "url": "https://21st.dev/community/components/s/hero",
+    "type": "React and Tailwind community components",
+    "access": "Detail and standalone desktop preview inspected; source gated and no license label visible.",
+    "investigated": [
+      {
+        "title": "Interactive Image Accordion",
+        "detail_url": "https://21st.dev/@minhxthanh/components/interactive-image-accordion",
+        "preview_url": "https://cdn.21st.dev/minhxthanh/interactive-image-accordion/default/bundle.1788797504559-62bd40d7-a17f-42ed-8d25-fbea892998fc.html",
+        "areas": ["split hero", "expandable image panels", "feature selection", "vertical labels"],
+        "directly_observed": ["1440 px desktop layout", "five image panels", "clicked panel expands horizontally", "generic divs used as controls", "no exposed selected state", "source account gate", "no license label visible"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "No license label or complete notice verified",
+        "locally_rendered": false,
+        "reuse_decision": "Composition reference only. Require keyboard-operable buttons and exposed selection state before adapting; do not reuse external images or AI claims."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / Hyperiux Full Screen Navigation",
+    "url": "https://21st.dev/community/components/s/navigation-menu",
+    "type": "React and Tailwind community navigation components",
+    "access": "Listing and standalone desktop preview inspected; full source account-gated and no license label visible.",
+    "investigated": [
+      {
+        "title": "Immersive Full Screen Navigation",
+        "detail_url": "https://21st.dev/@hyperiux/components/immersive-full-screen-nav",
+        "preview_url": "https://cdn.21st.dev/hyperiux/immersive-full-screen-nav/default/bundle.1789537775669-bc4f0b35-3480-4b0e-9a81-11800f0e6e3d.html",
+        "areas": ["full-screen navigation", "overlay", "large menu links", "project imagery", "social links"],
+        "directly_observed": ["1440 px desktop closed and open states", "menu aria-expanded state", "overlay aria-hidden state", "four large links", "two project images", "placeholder hash destinations", "focus trap claim from listing not independently verified"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "No complete license label or notice verified",
+        "locally_rendered": false,
+        "reuse_decision": "State and information-hierarchy reference only. Confirm keyboard focus behavior and replace placeholder routes before reuse."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / shadcnui-blocks CTA Noise Shader",
+    "url": "https://21st.dev/community/components/s/cta",
+    "type": "React and Tailwind community conversion components",
+    "access": "Detail and standalone desktop preview inspected. Marketplace labels MIT but full source and notice are account-gated.",
+    "investigated": [
+      {
+        "title": "CTA Section with Noise Shader",
+        "detail_url": "https://21st.dev/@shadcnui-blocks/components/cta-06",
+        "preview_url": "https://cdn.21st.dev/shadcnui-blocks/cta-06/default/bundle.1789778137741-69ef9205-a5a2-4b90-bcc2-573a00dec8ee.html",
+        "areas": ["conversion CTA", "canvas shader background", "paired actions", "developer tool marketing"],
+        "directly_observed": ["1440 px desktop preview", "headline and support copy", "two native buttons", "canvas background", "listed dependencies", "marketplace MIT label", "source gate"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "Marketplace labels MIT; complete notice and source not independently reviewed",
+        "locally_rendered": false,
+        "reuse_decision": "Hierarchy reference only. Verify complete notice, dependency fit and motion preferences before any future source review; replace all copy."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / Tailark Call To Action",
+    "url": "https://21st.dev/community/components/s/cta",
+    "type": "React and Tailwind community conversion components",
+    "access": "Detail and desktop preview inspected; source account-gated and no license label visible. Author and preview publisher differ.",
+    "investigated": [
+      {
+        "title": "Call To Action",
+        "detail_url": "https://21st.dev/@meschacirung/components/call-to-action",
+        "preview_url": "https://cdn.21st.dev/larsen66/call-to-action/default/bundle.1753821470052.html",
+        "areas": ["centered CTA", "primary and secondary action", "minimal hierarchy"],
+        "directly_observed": ["1440 px desktop preview", "centered heading/support copy/two links", "Latin placeholder copy", "both routes resolve to /", "Méschac/Tailark detail vs larsen66 preview path"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "No license label or complete notice verified",
+        "locally_rendered": false,
+        "reuse_decision": "Hierarchy reference only. Resolve preview provenance, license and actual destinations before any reuse."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / Ruixen Floating Nav",
+    "url": "https://21st.dev/community/components/s/navigation-menu",
+    "type": "React and Tailwind community navigation components",
+    "access": "Listing and standalone desktop preview inspected. No license label visible in the inspected detail.",
+    "investigated": [
+      {
+        "title": "Floating Nav",
+        "detail_url": "https://21st.dev/@ruixen.ui/components/floating-nav",
+        "preview_url": "https://cdn.21st.dev/ruixen.ui/floating-nav/default/bundle.1755844780227.html?theme=light",
+        "areas": ["bottom navigation", "floating capsule", "active section indicator", "responsive navigation"],
+        "directly_observed": ["1440 px desktop floating bar", "seven named buttons", "Home to Search indicator movement", "no aria-current or aria-pressed on selected item", "Framer Motion and lucide-react dependencies"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "No license label or complete notice verified",
+        "locally_rendered": false,
+        "reuse_decision": "Pattern reference only. Preserve keyboard support and communicate the selected destination programmatically if adapted."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / Ruixen Footer",
+    "url": "https://21st.dev/community/components/s/footer",
+    "type": "React and Tailwind community footer components",
+    "access": "Detail and standalone desktop preview inspected. No license label visible in inspected detail.",
+    "investigated": [
+      {
+        "title": "Footer",
+        "detail_url": "https://21st.dev/@ruixen.ui/components/footer-1",
+        "preview_url": "https://cdn.21st.dev/ruixen.ui/footer-1/default/bundle.1788796917351-aa6655bc-01f6-49af-a714-cc4314cff752.html?theme=light",
+        "areas": ["multi-column footer navigation", "company/legal resources", "social links", "status badges", "copyright strip"],
+        "directly_observed": ["1440 px desktop layout", "five link columns", "brand/description/socials", "Pro/New/Hiring badges", "divider and repeated legal links", "internal links route to 21st.dev referral destination", "no license label visible"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "No license label or complete notice verified",
+        "locally_rendered": false,
+        "reuse_decision": "Information grouping reference only. Replace all branding and route placeholders with approved content and working links."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / BeUI Expanding Arrow Button",
+    "url": "https://21st.dev/community/components/s/cta",
+    "type": "React and Tailwind community button components",
+    "access": "Detail, public registry JSON and desktop preview inspected. Marketplace labels MIT; complete notice not independently verified.",
+    "investigated": [
+      {
+        "title": "Expanding Arrow Button",
+        "detail_url": "https://21st.dev/@starc007/components/expanding-arrow-button",
+        "preview_url": "https://cdn.21st.dev/starc007/expanding-arrow-button/default/bundle.1790061845811-23b1926f-d08e-4235-bd7d-7c692f090389.html",
+        "source_url": "https://beui.dev/r/expanding-arrow-button.json",
+        "areas": ["CTA button", "dotted arrow animation", "hover response", "keyboard focus response"],
+        "directly_observed": ["1440 px desktop preview", "native type=button", "hover and keyboard focus expand accent", "button focus ring", "label opacity zero when active", "public registry code inspected", "reduced-motion branch in source", "no full license notice verified"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": true,
+        "source_acquired": false,
+        "license": "21st.dev labels MIT; complete license notice not independently reviewed",
+        "locally_rendered": false,
+        "reuse_decision": "Do not adapt the active state without keeping the text label visible. Verify complete notice and resolve shared helper dependencies before considering acquisition."
+      }
+    ]
+  },
+  {
+    "name": "21st.dev Community Components / Book A Call Button",
+    "url": "https://21st.dev/community/components/s/button",
+    "type": "React and Tailwind community button components",
+    "access": "Detail and standalone desktop preview inspected. Marketplace labels MIT but the complete implementation and notice are account-gated.",
+    "investigated": [
+      {
+        "title": "Book A Call Button",
+        "detail_url": "https://21st.dev/@abushaidislam7/components/book-a-call-button",
+        "preview_url": "https://cdn.21st.dev/abushaidislam7/book-a-call-button/default/bundle.1794727513683-94991832-cf67-4494-95b7-cf3baab76335.html",
+        "areas": ["booking CTA", "avatar pairing", "dark pill button", "hover morph"],
+        "directly_observed": ["1440 px desktop preview", "native button and accessible label", "hover reveal of YOU and Let's talk!", "no scheduling link or action", "MIT listing", "Framer Motion dependency", "geometric placeholder avatar"],
+        "screenshot_archived": false,
+        "private_visual_captures": true,
+        "source_code_inspected": false,
+        "source_acquired": false,
+        "license": "Marketplace labels MIT; full notice and implementation not independently reviewed",
+        "locally_rendered": false,
+        "reuse_decision": "Interaction reference only. Do not imply booking capability without a real destination; use approved photography/identity if any avatar is shown."
+      }
+    ]
+  }
+]
