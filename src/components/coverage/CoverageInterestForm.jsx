@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import "./community.css";
+import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, BriefcaseBusiness, Building2, CheckCircle2, Home, LoaderCircle, Check } from "lucide-react";
 import { makeReference, submitLead } from "@/lib/leads";
 
@@ -10,6 +11,7 @@ const AUDIENCES = [
 ];
 
 export function CoverageInterestForm({ initialAddress = "" }) {
+  const reduce = useReducedMotion();
   const [status, setStatus] = useState("idle");
   const [error, setError] = useState("");
   const [fieldErrors, setFieldErrors] = useState(/** @type {Record<string, string>} */ ({}));
@@ -81,7 +83,7 @@ export function CoverageInterestForm({ initialAddress = "" }) {
 
   if (status === "success") return (
     <div className="ci-form ci-success" role="status" tabIndex={-1} ref={successRef}>
-      <CheckCircle2 aria-hidden="true" size={36}/>
+      <motion.span className="ci-success-icon" initial={reduce ? false : { scale: 0.7, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={{ duration: 0.35 }}><CheckCircle2 aria-hidden="true" size={36}/></motion.span>
       <h3>Interest registered</h3>
       <p>The Fibrehood team has received your request for {form.area}.</p>
     </div>
@@ -90,22 +92,22 @@ export function CoverageInterestForm({ initialAddress = "" }) {
   return (
     <form ref={formRef} className="ci-form" aria-labelledby="coverage-interest-title" noValidate onSubmit={submit}>
       <h3 id="coverage-interest-title">Register interest</h3>
-      <p>Tell us where you’d like fibre and how we can reach you.</p>
+      <p>Tell us where you need fibre. We’ll pass your interest to the team.</p>
       <fieldset className="ci-categories" disabled={status === "sending"}>
         <legend>I’m registering for a</legend>
         <div>{AUDIENCES.map(({ value, label, Icon }) => (
           <label key={value}>
             <input type="radio" name="type" value={value} checked={form.type === value} onChange={update}/>
-            <span><Icon aria-hidden="true" size={20}/>{label}<Check className="ci-check" aria-hidden="true" size={15}/></span>
+            <span><Icon aria-hidden="true" size={20}/>{label}<span className="ci-radio" aria-hidden="true"><Check size={12}/></span></span>
           </label>
         ))}</div>
       </fieldset>
       <div className="ci-fields">
-        {field("area", "Suburb / area", { required: true, autoComplete: "address-level2" })}
-        {field("street", "Street or building", { autoComplete: "address-line1" })}
-        {field("name", "Full name", { required: true, autoComplete: "name" })}
-        {field("phone", "Mobile / WhatsApp", { required: true, type: "tel", autoComplete: "tel" })}
-        {field("email", "Email address", { type: "email", autoComplete: "email" })}
+        {field("name", "Full name", { required: true, autoComplete: "name", placeholder: "Your name" })}
+        {field("phone", "Mobile / WhatsApp", { required: true, type: "tel", autoComplete: "tel", placeholder: "+263 ..." })}
+        {field("email", "Email address", { type: "email", autoComplete: "email", placeholder: "name@example.com" })}
+        {field("area", "Suburb / area", { required: true, autoComplete: "address-level2", placeholder: "e.g. Southview Park" })}
+        {field("street", "Street or building", { autoComplete: "address-line1", placeholder: "e.g. 12 Fife Ave" })}
       </div>
       <label className="ci-consent">
         <input type="checkbox" name="consent" required disabled={status === "sending"} checked={form.consent} onChange={(event) => {
@@ -116,7 +118,7 @@ export function CoverageInterestForm({ initialAddress = "" }) {
       </label>
       {fieldErrors.consent && <p id="ci-consent-error" className="ci-error">{fieldErrors.consent}</p>}
       {error && <p role="alert" className="ci-alert">{error}</p>}
-      <button className="ci-submit" type="submit" disabled={status === "sending"}>
+      <button className="ci-submit" type="submit" aria-busy={status === "sending"} disabled={status === "sending"}>
         {status === "sending" ? <>Sending… <LoaderCircle className="ci-spin" aria-hidden="true"/></> : <>Register interest <ArrowRight aria-hidden="true" size={20}/></>}
       </button>
     </form>
