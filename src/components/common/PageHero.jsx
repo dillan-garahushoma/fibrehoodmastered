@@ -14,10 +14,10 @@ export function PageHero({ eyebrow, title, subtitle, tone = "dark", children, al
   const labelWrapClass = align === "center" ? "text-center" : "";
   const labelClass = align === "center" ? "justify-center" : "";
   const titleClass = cn(
-    "mt-5 font-heading text-4xl font-extrabold tracking-tighter sm:text-5xl md:text-6xl",
+    "mt-6 font-heading text-[2.35rem] leading-[1.08] font-extrabold tracking-tighter sm:text-5xl md:text-6xl",
     dark ? "text-paper" : "text-signal"
   );
-  const subtitleClass = cn("mt-5 text-base leading-relaxed sm:text-lg", dark ? "text-paper/75" : "text-ink-soft");
+  const subtitleClass = cn("mt-6 text-base leading-relaxed sm:text-lg", dark ? "text-paper/75" : "text-ink-soft");
 
   return (
     <section className={sectionClass}>
@@ -49,7 +49,7 @@ export function PageHero({ eyebrow, title, subtitle, tone = "dark", children, al
             </motion.p>
           )}
           {children && (
-            <motion.div variants={entranceItem} className="mt-8">
+            <motion.div variants={entranceItem} className="mt-10">
               {children}
             </motion.div>
           )}

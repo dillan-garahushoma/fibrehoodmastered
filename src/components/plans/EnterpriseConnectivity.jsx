@@ -54,12 +54,12 @@ export default function EnterpriseConnectivity({
 
   if (variant === "plans") {
     return (
-      <section className="bg-paper py-3 sm:py-4">
+      <section className="bg-paper py-8 sm:py-10">
         <div className="container-lattice">
           <div className="relative isolate overflow-hidden rounded-[1.5rem] bg-signal-deep text-paper sm:rounded-[1.75rem]">
             <img src={imageSrc} alt="" aria-hidden="true" loading="lazy" className="absolute inset-0 -z-10 h-full w-full object-cover object-center" />
             <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-signal-deep/95 via-signal-deep/85 to-signal-deep/65" />
-            <div className="relative grid gap-6 p-6 sm:p-8 lg:grid-cols-[1.15fr_1.4fr_auto] lg:items-center lg:gap-8">
+            <div className="relative grid gap-7 p-6 sm:p-8 lg:grid-cols-[1.15fr_1.4fr_auto] lg:items-center lg:gap-8">
               <div>
                 <p className="text-xs font-bold uppercase tracking-[0.18em] text-loop">Large enterprise</p>
                 <h2 className="mt-2 font-heading text-2xl font-bold leading-tight tracking-tight text-paper sm:text-3xl">Connectivity built around your organisation</h2>
