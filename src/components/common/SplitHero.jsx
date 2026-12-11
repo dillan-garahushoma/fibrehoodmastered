@@ -86,8 +86,8 @@ export function SplitHero({
             : "lg:grid lg:grid-cols-[45%_55%] lg:min-h-[80svh]"
         } ${
           bottomContent
-            ? "pt-28 pb-12 sm:pt-32 sm:pb-14 lg:min-h-[85vh] lg:justify-center lg:pt-20 lg:pb-10"
-            : "pt-28 pb-16 sm:pt-32 sm:pb-20 lg:min-h-[82vh] lg:justify-center lg:pt-24 lg:pb-20"
+            ? "pt-28 pb-16 sm:pt-32 sm:pb-14 lg:min-h-[85vh] lg:justify-center lg:pt-20 lg:pb-10"
+            : "pt-28 pb-20 sm:pt-32 sm:pb-20 lg:min-h-[82vh] lg:justify-center lg:pt-24 lg:pb-20"
         } lg:items-stretch`}
         variants={entranceContainer}
         initial={reduce ? false : "hidden"}
@@ -107,7 +107,7 @@ export function SplitHero({
 
           <motion.h1
             variants={entranceItem}
-            className="mt-5 max-w-xl font-heading text-3xl font-extrabold leading-[1.12] tracking-tighter text-paper drop-shadow-[0_2px_10px_rgba(7,34,72,0.7)] sm:mt-6 sm:text-4xl lg:text-[3.5rem] lg:leading-[1.05]"
+            className="mt-6 max-w-xl font-heading text-3xl font-extrabold leading-[1.12] tracking-tighter text-paper drop-shadow-[0_2px_10px_rgba(7,34,72,0.7)] sm:mt-6 sm:text-4xl lg:text-[3.5rem] lg:leading-[1.05]"
           >
             {title}
           </motion.h1>
@@ -115,14 +115,14 @@ export function SplitHero({
           {subtitle && (
             <motion.p
               variants={entranceItem}
-              className="mt-4 max-w-lg text-sm leading-relaxed text-paper/90 drop-shadow-[0_1px_4px_rgba(7,34,72,0.8)] sm:mt-5 sm:text-base lg:text-lg"
+              className="mt-5 max-w-lg text-sm leading-relaxed text-paper/90 drop-shadow-[0_1px_4px_rgba(7,34,72,0.8)] sm:mt-5 sm:text-base lg:text-lg"
             >
               {subtitle}
             </motion.p>
           )}
 
           {children && (
-            <motion.div variants={entranceItem} className="mt-7 sm:mt-9">
+            <motion.div variants={entranceItem} className="mt-8 sm:mt-9">
               {children}
             </motion.div>
           )}
