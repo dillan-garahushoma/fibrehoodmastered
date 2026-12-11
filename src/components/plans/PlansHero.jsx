@@ -21,7 +21,7 @@ export function PlansHero() {
           <h1 id="plans-heading" className="mt-3 max-w-[34rem] font-heading text-[2.6rem] font-extrabold leading-[0.98] tracking-[-0.035em] text-loop sm:text-5xl lg:text-[3.65rem]">
             Fibre plans for every home and business
           </h1>
-          <p className="mt-4 max-w-xl text-base leading-relaxed text-loop-soft sm:text-lg">
+          <p className="mt-4 max-w-xl text-base leading-relaxed text-loopsoft sm:text-lg">
             Fast, reliable and affordable fibre internet, built to keep you connected at home, at work and beyond.
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
