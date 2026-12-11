@@ -1,15 +1,14 @@
 import React, { useEffect, useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { useLocation } from "react-router-dom";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowRight, LocateFixed, Loader2, MapPin, MessageCircle, Search } from "lucide-react";
+import { ArrowRight, LocateFixed, Loader2, MapPin, Search } from "lucide-react";
 import CoverageMap from "./CoverageMap";
-import { CoverageInterestForm } from "./CoverageInterestForm";
+import CommunityInterestSection from "./CommunityInterestSection";
 import { getTowns, resolveCoverage, searchAddresses, getCurrentPosition, reverseGeocode } from "@/lib/coverageService";
 import { statusMeta } from "@/data/coverageStatus";
 
 const ROLLOUTS = ["Southview Park", "Mabvuku–Tafara", "Harare Avenues"];
 const HARARE = [-17.8252, 31.0335];
-const SHARE_COPY = "Fibrehood is bringing fibre to our area. The more of us register, the sooner they build: fibrehood.co.zw/coverage";
 const TOWNS = getTowns();
 const MAP_LAYERS = [
   { id: "rollout", label: "FTTH rollout", color: "bg-loop" },
@@ -37,7 +36,6 @@ export default function CoverageExperience() {
   const [result, setResult] = useState(null);
   const [selectedTown, setSelectedTown] = useState("harare");
   const [layerVisibility, setLayerVisibility] = useState({ rollout: true, network: true });
-  const [shareOpened, setShareOpened] = useState(false);
   const [locating, setLocating] = useState(false);
   const [showLocationAction, setShowLocationAction] = useState(false);
 
@@ -123,7 +121,6 @@ export default function CoverageExperience() {
     setFlyTarget({ lat, lng, zoom: townId === "harare" ? 10 : 11, nonce: Date.now() });
   };
 
-  const shareUrl = `https://wa.me/?text=${encodeURIComponent(SHARE_COPY)}`;
 
   return (
     <>
@@ -212,27 +209,7 @@ export default function CoverageExperience() {
         </div>
       </section>
 
-      <section className="bg-signal-deep py-16 text-paper sm:py-20">
-        <div className="container-lattice grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-start lg:gap-14">
-          <div>
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-loop">Express interest</p>
-            <h2 className="mt-3 max-w-xl font-heading text-3xl font-bold tracking-tight text-paper sm:text-4xl">Bring Fibrehood to your community</h2>
-            <ol className="mt-8 space-y-5">
-              {["Register your area", "Share with your community", "We build when there’s enough interest"].map((step, index) => <li key={step} className="flex items-center gap-4"><span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-paper text-lg font-bold text-signal shadow-[0_8px_20px_-12px_rgba(0,0,0,0.6)]">{index + 1}</span><span className="font-semibold text-paper">{step}</span></li>)}
-            </ol>
-            <div className="mt-8 flex max-w-xl items-start gap-3 rounded-2xl border border-paper/20 bg-paper/10 p-4 text-sm leading-relaxed text-paper">
-              <MessageCircle className="mt-0.5 h-5 w-5 shrink-0 text-loop" aria-hidden="true" />
-              <p>{SHARE_COPY}</p>
-            </div>
-            <a href={shareUrl} target="_blank" rel="noreferrer" onClick={() => setShareOpened(true)} className="mt-5 inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-loop px-6 text-sm font-bold text-on-yellow-button shadow-[0_12px_26px_-14px_rgba(255,204,0,0.48)] transition-[transform,box-shadow] hover:-translate-y-0.5 hover:shadow-[0_16px_30px_-13px_rgba(255,204,0,0.5)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-loop active:translate-y-0"><MessageCircle className="h-4 w-4" aria-hidden="true" />Forward to your WhatsApp group <ArrowRight className="h-4 w-4" aria-hidden="true" /></a>
-            {shareOpened && <p role="status" className="mt-3 text-sm text-paper/75">Your WhatsApp message is ready to share.</p>}
-            <Link to="/partners" className="mt-7 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-paper underline decoration-paper/40 underline-offset-4 transition-colors hover:text-loop hover:decoration-loop focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-loop">Manage a complex or estate? Partner with us <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
-          </div>
-          <div id="coverage-register" className="scroll-mt-28">
-            <CoverageInterestForm initialAddress={registerAddress || address} />
-          </div>
-        </div>
-      </section>
+      <CommunityInterestSection initialAddress={registerAddress || address} />
     </>
   );
 }
