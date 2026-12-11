@@ -1,0 +1,37 @@
+# Fibrehood
+
+> Potential Lives Everywhere. Fibrehood offers home and business fibre services in Zimbabwe. Availability is confirmed at each address.
+
+## Contact
+
+- **Website**: https://fibrehood.co.zw
+- **Customer support / WhatsApp**: +263 784 416 605
+- **Sales**: +263 780 711 337
+- **Support email**: support@fibrehood.co.zw
+- **Sales email**: sales@fibrehood.co.zw
+
+## Plans
+
+### Home fibre
+
+- Starter: US$40/month, up to 5 Mbps
+- Smart: US$50/month, up to 15 Mbps
+- Pro: US$65/month, up to 30 Mbps
+- Ultra: US$85/month, up to 100 Mbps
+- Home plans include unlimited data, free installation, a router and month-to-month service. One-time activation is from US$65.
+
+### Business fibre
+
+- Micro: US$75/month, up to 25 Mbps symmetric, US$100 activation
+- Small: US$125/month, up to 40 Mbps symmetric, US$150 activation
+- Medium: US$190/month, up to 50 Mbps symmetric, US$250 activation
+
+## Pages
+
+- [Service Plans](https://fibrehood.co.zw/plans)
+- [Check Coverage](https://fibrehood.co.zw/coverage): availability is confirmed at the customer's address.
+- [About Fibrehood](https://fibrehood.co.zw/about)
+- [Partner With Us](https://fibrehood.co.zw/partners): for residents' associations, developers, property managers and body corporates.
+- [Support](https://fibrehood.co.zw/faq)
+- [Contact](https://fibrehood.co.zw/contact)
+- [Sign Up](https://fibrehood.co.zw/signup)
