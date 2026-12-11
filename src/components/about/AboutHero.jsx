@@ -1,7 +1,7 @@
 export default function AboutHero() {
   return (
     <section className="overflow-hidden bg-signal-deep text-paper" aria-labelledby="about-hero-title">
-      <div className="container-lattice grid items-center gap-12 py-16 sm:py-20 lg:min-h-[38rem] lg:grid-cols-[1.04fr_0.96fr] lg:gap-16 lg:py-24">
+      <div className="container-lattice grid items-center gap-12 py-20 sm:py-20 lg:min-h-[38rem] lg:grid-cols-[1.04fr_0.96fr] lg:gap-16 lg:py-24">
         <div className="max-w-2xl">
           <h1 id="about-hero-title" className="font-heading max-w-[15ch] text-balance text-4xl font-bold leading-[1.02] tracking-[-0.035em] text-paper sm:text-5xl lg:text-6xl">
             <span className="sr-only">We exist to unlock opportunities and Potential Lives Everywhere</span>
@@ -9,7 +9,7 @@ export default function AboutHero() {
               We exist to unlock opportunities and Potential Lives Everywhere
             </span>
           </h1>
-          <p className="mt-5 max-w-[34ch] text-base font-medium leading-relaxed text-paper/90 sm:text-lg">
+          <p className="mt-6 max-w-[34ch] text-base font-medium leading-relaxed text-paper/90 sm:text-lg">
             Affordable fibre for low-income communities.
           </p>
         </div>
