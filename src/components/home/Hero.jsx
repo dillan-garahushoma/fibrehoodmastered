@@ -40,11 +40,11 @@ export function Hero() {
             Fast, reliable fibre for your community
           </motion.h1>
 
-          <motion.p variants={entranceItem} className="mt-3 max-w-md text-sm font-medium leading-relaxed text-paper/90 drop-shadow-[0_1px_4px_rgba(7,34,72,0.8)] sm:text-base">
+          <motion.p variants={entranceItem} className="mt-4 max-w-md text-sm font-medium leading-relaxed text-paper/90 drop-shadow-[0_1px_4px_rgba(7,34,72,0.8)] sm:text-base">
             Affordable plans to suit every household.
           </motion.p>
 
-          <motion.div variants={entranceItem} className="mt-6 sm:mt-7">
+          <motion.div variants={entranceItem} className="mt-8 sm:mt-7">
             <span className="text-xs font-bold uppercase tracking-[0.2em] text-paper/80 drop-shadow-[0_1px_4px_rgba(7,34,72,0.8)]">
               From
             </span>
@@ -58,7 +58,7 @@ export function Hero() {
             </div>
           </motion.div>
 
-          <motion.div variants={entranceItem} className="mt-auto flex flex-col gap-3 pt-10 sm:flex-row sm:items-center sm:pt-12 lg:mt-8 lg:pt-0">
+          <motion.div variants={entranceItem} className="mt-auto flex flex-col gap-4 pt-12 sm:flex-row sm:items-center sm:pt-12 lg:mt-8 lg:pt-0">
             <Link
               to="/signup"
               className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-loop px-7 text-sm font-semibold text-on-yellow-button transition-all hover:bg-loop/90 hover:shadow-loop focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-loop sm:w-auto"
