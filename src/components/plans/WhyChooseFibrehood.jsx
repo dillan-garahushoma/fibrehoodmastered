@@ -18,10 +18,10 @@ function ReasonItem({ icon: Icon, title }) {
 
 export default function WhyChooseFibrehood() {
   return (
-    <section className="bg-paper py-5 sm:py-6">
-      <div className="container-lattice grid gap-5 border-y border-line py-6 lg:grid-cols-[15rem_1fr] lg:items-center">
+    <section className="bg-paper py-8 sm:py-10">
+      <div className="container-lattice grid gap-6 border-y border-line py-8 lg:grid-cols-[15rem_1fr] lg:items-center">
         <h2 className="max-w-[14rem] font-heading text-2xl font-bold leading-tight tracking-tight text-signal sm:text-3xl">Why choose Fibrehood?</h2>
-        <ul className="grid grid-cols-2 gap-x-4 gap-y-3 lg:grid-cols-4 lg:gap-0">
+        <ul className="grid grid-cols-2 gap-x-5 gap-y-4 lg:grid-cols-4 lg:gap-0">
           {REASONS.map((item) => <ReasonItem key={item.title} {...item} />)}
         </ul>
       </div>
