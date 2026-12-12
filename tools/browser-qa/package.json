@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "test:signup": "node signup-refinement.cjs"
+  },
   "dependencies": {
     "playwright": "^1.63.0"
   }
