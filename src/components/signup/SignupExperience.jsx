@@ -6,6 +6,7 @@ import {
   Check,
   CheckCircle2,
   ChevronDown,
+  Copy,
   LoaderCircle,
   Mail,
   MapPin,
@@ -313,40 +314,92 @@ function activeStepLabel(step) {
 
 function SignupSuccess({ result, selectedPlan }) {
   const reduceMotion = useReducedMotion();
+  const [copyState, setCopyState] = useState("idle");
+
+  async function copyReference() {
+    try {
+      if (!navigator.clipboard?.writeText) throw new Error("Clipboard unavailable");
+      await navigator.clipboard.writeText(result.reference);
+      setCopyState("copied");
+    } catch {
+      setCopyState("unavailable");
+    }
+  }
 
   return (
     <motion.section
       className="signup-success"
-      role="status"
+      role="region"
       aria-labelledby="signup-success-heading"
       initial={reduceMotion ? false : { opacity: 0, y: 10 }}
       animate={{ opacity: 1, y: 0 }}
       transition={reduceMotion ? { duration: 0 } : { duration: 0.38, ease: [0.16, 1, 0.3, 1] }}
     >
-      <div className="signup-success__mark" aria-hidden="true">
-        <CheckCircle2 size={30} strokeWidth={1.7} />
-      </div>
-      <div className="signup-success__copy">
-        <h2 id="signup-success-heading">Request received, {result.firstName}.</h2>
-        <p>
-          The Fibrehood team will follow up by {result.preferredContact} about your connection request.
-        </p>
+      <span className="signup-visually-hidden" role="status">
+        Request received. The Fibrehood team will follow up by {result.preferredContact}.
+      </span>
+      <div className="signup-success__main">
+        <div className="signup-success__intro">
+          <div className="signup-success__mark" aria-hidden="true">
+            <CheckCircle2 size={28} strokeWidth={1.8} />
+          </div>
+          <div className="signup-success__copy">
+            <h2 id="signup-success-heading">Request received.</h2>
+            <p>Thanks, {result.firstName}. Your connection request is with the Fibrehood team.</p>
+          </div>
+        </div>
+
         <dl className="signup-success__details">
           {selectedPlan && (
             <div>
-              <dt>Plan you selected</dt>
+              <dt>Selected plan</dt>
               <dd>{selectedPlan.name}</dd>
             </div>
           )}
           <div>
-            <dt>Reference</dt>
-            <dd>{result.reference}</dd>
+            <dt>Follow-up by</dt>
+            <dd>{result.preferredContact}</dd>
           </div>
         </dl>
+
+        <div className="signup-success__reference">
+          <div>
+            <span className="signup-success__reference-label">Your reference</span>
+            <strong>{result.reference}</strong>
+          </div>
+          <button type="button" onClick={copyReference} className="signup-success__copy-button">
+            {copyState === "copied" ? <Check size={15} aria-hidden="true" /> : <Copy size={15} aria-hidden="true" />}
+            {copyState === "copied" ? "Copied" : "Copy reference"}
+          </button>
+          <span className="signup-success__copy-feedback" aria-live="polite">
+            {copyState === "unavailable" ? "Clipboard access is unavailable. Select the reference to copy it." : ""}
+          </span>
+        </div>
+
         <Link className="signup-success__home" to="/">
           Return home <ArrowRight size={16} aria-hidden="true" />
         </Link>
       </div>
+
+      <aside className="signup-success__next" aria-labelledby="signup-success-next-heading">
+        <h3 id="signup-success-next-heading">What happens next</h3>
+        <ol className="signup-success__steps">
+          <li>
+            <span className="signup-success__step-marker" aria-hidden="true" />
+            <div>
+              <strong>Coverage check</strong>
+              <p>We’ll check coverage for the address you shared.</p>
+            </div>
+          </li>
+          <li>
+            <span className="signup-success__step-marker" aria-hidden="true" />
+            <div>
+              <strong>Personal follow-up</strong>
+              <p>The Fibrehood team will be in touch by {result.preferredContact}.</p>
+            </div>
+          </li>
+        </ol>
+      </aside>
     </motion.section>
   );
 }
